@@ -1,0 +1,7 @@
+![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/TrekSharp.AdventureTools/wwwroot/mstile-150x150.png)
+
+# Welcome to the TrekSharp wiki!
+
+TrekSharp is a Blazor WebAssembly project designed to create tools for assisting Players and Game-Masters for playing Modiphius's Star Trek Adventures Tabletop RPG. 
+
+This wiki serves as a usage guide to the various features that TrekSharp provides both to Players and Game-Masters alike. 
