@@ -1,5 +1,7 @@
 The Plot Writer is a tool for a Game-Master to create and publish their own episodes or arcs. Simply fill in all the data for your episode.
 
+This tool can be accessed in the navigation menu under **Create > Plot**
+
 # Acts
 Since an episode can be broken up into different acts, this is the same structure that the Plot Writer tool takes. Use the **New Act** button to add a new act to the episode. You can then name and describe the act in the newly appeared input fields. 
 
