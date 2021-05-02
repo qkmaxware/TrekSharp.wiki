@@ -1,5 +1,7 @@
 Despite the fact that the source books provided for any tabletop RPG are filled to the brim with NPCs, enemies, items and lore almost every Game-Master will at one point or another run into a situation where they need to create something custom for their campaign, arc or episode. The Homebrew creation tool will allow custom data to be created that will be stored in the special **Homebrew** source available for all other content creation tools within TrekSharp. 
 
+All homebrew creation tools are located in the navigation menu under **Create > Homebrew Data**
+
 # Custom Species
 One type of custom data that a GM may need is a custom species in the cases of first contact situations, or just for designing cool new races for Players to be able to use. Creating a custom species involves choosing a name, description, homeworld, as well as species specific traits and some initial attribute modifiers which can be used during player character creation.
 
