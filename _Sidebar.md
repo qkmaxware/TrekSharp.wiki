@@ -3,11 +3,10 @@
 - [Player and GM Views](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
 - For Players
   - [Switching to Player View](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
-  - Player Characters 
-    - [Creating Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Characters)
+  - [Creating Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Characters)
     - [Importing Characters](https://github.com/qkmaxware/TrekSharp/wiki/Importing-Characters)
-    - [Viewing Your Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets)
   - [Creating Support Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Support-Characters)
+  - [Viewing Your Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
 - For GMs
