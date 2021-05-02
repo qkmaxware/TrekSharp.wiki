@@ -12,7 +12,9 @@
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
 - For GMs
   - [Writing Episodes](https://github.com/qkmaxware/TrekSharp/wiki/Plot-Writer)
-  - [Homebrewing](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Homebrew-Data)
+  - Homebrewing
+    - [Creating Data](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Homebrew-Data)
+    - [Updating Data](https://github.com/qkmaxware/TrekSharp/wiki/Modifying-Homebrew-Data)
   - Creating Battle Grids
     - [Space Battle Grids](https://github.com/qkmaxware/TrekSharp/wiki/Space-Battle-Grids)
     - [Spacecraft Interiors](https://github.com/qkmaxware/TrekSharp/wiki/Spacecraft-Battle-Grids)
