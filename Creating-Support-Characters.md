@@ -1,0 +1,6 @@
+Support characters can be used by Players in place of their own character or as NPC for use by the Game-Master. To create support characters you can use the support character creator which can be accessed by the navigation bar along the left hand side of the app.
+
+# Usage
+The support character creator operates similarly to the lifepath character creator, but is used for creating support characters rather than for player characters. Navigate between the steps of the support character creator using the 'Back' and 'Next' button running along the bottom of each page. Unlike the lifepath character creator, the support character creator has less stages to go through making it a much faster option in many cases.
+
+The first stage of the support character creator is the source selector, this selector will enable to disable character creation options from various official and unofficial source books. Click here for more information on the [source selector](https://github.com/qkmaxware/TrekSharp/wiki/Source-Selection).
