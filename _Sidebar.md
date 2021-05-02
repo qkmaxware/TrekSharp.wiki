@@ -6,6 +6,7 @@
   - Player Characters 
     - [Creating Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Characters)
     - [Importing Characters](https://github.com/qkmaxware/TrekSharp/wiki/Importing-Characters)
+    - [Viewing Your Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets)
   - [Creating Support Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Support-Characters)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
