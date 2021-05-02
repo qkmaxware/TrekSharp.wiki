@@ -8,5 +8,6 @@
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
 - For GMs
   - [Writing Episodes](https://github.com/qkmaxware/TrekSharp/wiki/Plot-Writer)
+  - [Creating the Party's Vessel](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Player-Vessels)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Threat](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
