@@ -5,7 +5,11 @@ The player character Lifepath creation tool steps players through the process of
 
 The first stage of the Lifepath creator is the source selector, this selector will enable to disable character creation options from various official and unofficial source books. Click here for more information on the [source selector](https://github.com/qkmaxware/TrekSharp/wiki/Source-Selection).
 
+This tool can be accessed in the navigation menu under **Create > Player Character > Lifepath Creation**
+
 # Random Generation
 The random player character tool will randomly create a player character using some minimal configuration options. This tool is intended for use with Players who do not want to go through the Lifepath creation tool, or for Game-Masters who quickly need to spin up a new important NPC but don't have the time to go through Lifepath creation. 
 
 The random generator employees a the source selector, this selector will enable to disable character creation options from various official and unofficial source books. Adding more sources will allow more options for the random generator to consider. Click here for more information on the [source selector](https://github.com/qkmaxware/TrekSharp/wiki/Source-Selection).
+
+This tool can be accessed in the navigation menu under **Create > Player Character > Random**
