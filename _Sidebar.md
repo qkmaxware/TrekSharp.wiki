@@ -11,14 +11,17 @@
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
 - For GMs
+  - [Switching to GM View](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
   - [Creating the Party's Vessel](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Player-Vessels)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Threat](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
   - [Tracking Extended Task Progress](https://github.com/qkmaxware/TrekSharp/wiki/Extended-Task-Tracker)
-  - [Writing Episodes](https://github.com/qkmaxware/TrekSharp/wiki/Plot-Writer)
   - Creating Encounters
-    - [Space Battle Grids](https://github.com/qkmaxware/TrekSharp/wiki/Space-Battle-Grids)
-    - [Spacecraft Interiors](https://github.com/qkmaxware/TrekSharp/wiki/Spacecraft-Battle-Grids)
+    - [Managing Participants](https://github.com/qkmaxware/TrekSharp/wiki/Encounter-Manager)
+    - Battle Grids
+      - [Space Battle Grids](https://github.com/qkmaxware/TrekSharp/wiki/Space-Battle-Grids)
+      - [Spacecraft Interiors](https://github.com/qkmaxware/TrekSharp/wiki/Spacecraft-Battle-Grids)
+  - [Writing Episodes](https://github.com/qkmaxware/TrekSharp/wiki/Plot-Writer)
   - Homebrewing
     - [Creating Data](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Homebrew-Data)
     - [Updating Data](https://github.com/qkmaxware/TrekSharp/wiki/Modifying-Homebrew-Data)
