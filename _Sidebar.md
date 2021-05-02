@@ -6,5 +6,6 @@
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
 - For GMs
+  - [Writing Episodes](https://github.com/qkmaxware/TrekSharp/wiki/Plot-Writer)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Threat](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
