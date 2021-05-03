@@ -5,6 +5,8 @@ Different views can be toggled between using the buttons along the top of the na
 
 TrekSharp loads up in the GM view, if the Player view is requires it will have to be toggled each time the app is loaded.
 
+![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/view_switcher.png)
+
 # Player View
 Players only need to be able to create and manage their character. In the Player view most of the links in the navigation menu will vanish leaving only those required for creating new player characters, or managing their existing characters. Additionally players can create support characters as well as player characters since there are cases where Players can choose to use a support character over their player character. 
 
