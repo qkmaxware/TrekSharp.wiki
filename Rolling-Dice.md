@@ -1,6 +1,8 @@
 # Where
 The dice roller is located in the toolshelf which can be accessed by the **Tools** tab on the top right corner of the application. Clicking that tab will open the toolshelf which contains the dice roller.
 
+![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/dice_roller.png)
+
 # Add Dice to Pool
 In the dice roller there are 3 buttons running along the top of the roller. These buttons represent different kinds of dice. From left to right the dice are a "challenge die", a plain "d6", and a "d20". Clicking any of these dice will automatically add one of those dice to the dice pool located just below the dice selector. You can add any number of, or combination of, all 3 of the different kinds of dice. 
 
