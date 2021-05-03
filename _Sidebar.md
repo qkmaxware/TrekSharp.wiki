@@ -12,6 +12,7 @@
     - [Promotion](https://github.com/qkmaxware/TrekSharp/wiki/Promotions)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
+  - [Keeping a Personal Log](https://github.com/qkmaxware/TrekSharp/wiki/Personal-Logs)
 - For GMs
   - [Switching to GM View](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
   - [Creating the Party's Vessel](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Player-Vessels)
