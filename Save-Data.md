@@ -12,3 +12,5 @@ To load saved application data, in JSON format, you can open the loading dialog 
 The loading dialog contains a large empty text area for the JSON data. To load a JSON file you can either manually copy the contents of the file into the text area and press the **Load** button at the bottom right of the dialog. To create an easier method for loading files, there is a file picker at the top of the dialog. Once a json file has been picked here, its contents will be automatically read and put into the JSON text area. Just like with the manual JSON entry press the **Load** button to confirm. 
 
 Depending on the size of the JSON data this may take a second to load. If there are any errors with this loading procedure then those will show up in the dialog and the dialog will stay open. If the loading was successful it will automatically close. 
+
+![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/load_dialog.png)
