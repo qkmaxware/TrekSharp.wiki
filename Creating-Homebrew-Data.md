@@ -8,5 +8,8 @@ One type of custom data that a GM may need is a custom species in the cases of f
 # Custom NPC Type
 Custom NPC types are characters that are designed to be used during various encounters. GMs can use this tool to create major, notable, or minor NPCs belonging to any species including homebrewed species. For instance, maybe your campaign calls for an Andorian Guardsman and none of the sourcebooks have any data about such an NPC, you could create such an NPC here and then use it when designing player encounters.
 
+# Custom Vessel Class
+Custom vessel classes are spaceframes that serve as the basis of player or npc vessels. GMs can use this tool to create powerful or weak classes of starships that can serve either the roll of a player vessel, or as an enemy vessel never before seen in the extended media. 
+
 # Custom Items
 Custom items cover a broad range of different things. From clothing, tools, weapons, or other McGuffins the custom item creator exists for this purpose. Once created these items can be given to player characters, support characters, or even encounter NPCs as weapons or rewards after combat.  
