@@ -3,6 +3,11 @@ The dice roller is located in the toolshelf which can be accessed by the **Tools
 
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/dice_roller.png)
 
+Alternatively, the dice roller can be accessed on any [Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets). If you click an Attribute and Discipline combination a button will appear at the bottom of the sheet to instantly roll 2d20 against that target score. You can also click the challenge die next to any weapon to roll damage against that many challenge dice.
+
+![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/roll_task.png) 
+![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/roll_attack.png)
+
 # Add Dice to Pool
 In the dice roller there are 3 buttons running along the top of the roller. These buttons represent different kinds of dice. From left to right the dice are a "challenge die", a plain "d6", and a "d20". Clicking any of these dice will automatically add one of those dice to the dice pool located just below the dice selector. You can add any number of, or combination of, all 3 of the different kinds of dice. 
 
