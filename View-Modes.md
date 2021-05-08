@@ -3,7 +3,7 @@ Since Players and Game-Masters have different needs and desires when it comes to
 
 Different views can be toggled between using the buttons along the top of the navigation menu, next to the home button. The current view will be highlighted in blue while the other views will remain black. In reality, these views simply change the navigation menu to only show specific links in specific views. 
 
-TrekSharp loads up in the GM view, if the Player view is requires it will have to be toggled each time the app is loaded.
+TrekSharp loads up in the Player view, if the GM view is required it will have to be toggled each time the app is loaded.
 
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/view_switcher.png)
 
