@@ -6,7 +6,7 @@ Since TrekSharp is a web-application, data may be lost when the cache is cleared
 
 <img src="https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/TrekSharp.AdventureTools/wwwroot/assets/save.png" width="64"/>
 
-To prevent users from accidently leaving the web-application without saving their data, any attempt to navigate away from the page will result in a browser confirmation dialog which requires user to confirm that they want to leave the webpage. 
+To prevent users from accidently leaving the web-application without saving their data, the current app's data is saved to the browser's local storage and will attempt to be automatically loaded next time the page is visited.
 
 # Loading 
 TrekSharp will automatically try to load the last file used as it is persisted to the browser's local storage. To load any different save files, in JSON format, you can open the loading dialog by using the load button which is located at the bottom of the navigation menu and looks like a box with an arrow pointing upwards. Pressing this button will open the load dialog. 
