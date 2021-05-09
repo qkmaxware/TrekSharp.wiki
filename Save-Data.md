@@ -22,4 +22,6 @@ Depending on the size of the JSON data this may take a second to load. If there 
 # Creating a New file
 Since the app will automatically try to load the last used data, some users may want to start fresh with no data. The **new** button next to the save and load buttons allows for the app's data to be cleared and started from scratch. Please save any changes before using the **new** button as any unsaved changes will be lost.
 
+The **new** button looks like a large plus or addition symbol.
+
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/TrekSharp.AdventureTools/wwwroot/assets/new.png)
