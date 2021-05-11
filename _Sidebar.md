@@ -5,6 +5,7 @@
   - [Switching to Player View](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
   - [Creating Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Characters)
     - [Importing Characters](https://github.com/qkmaxware/TrekSharp/wiki/Importing-Characters)
+    - [Creating Miniatures](https://github.com/qkmaxware/TrekSharp/wiki/Character-Miniatures)
   - [Creating Support Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Support-Characters)
   - [Viewing Your Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets)
   - Character Progression
