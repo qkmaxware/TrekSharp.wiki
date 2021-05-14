@@ -1,5 +1,6 @@
 - [Home](https://github.com/qkmaxware/TrekSharp/wiki)
 - [Save Data](https://github.com/qkmaxware/TrekSharp/wiki/Save-Data)
+- [Updating](https://github.com/qkmaxware/TrekSharp/wiki/Updating)
 - [Player and GM Views](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
 - For Players
   - [Switching to Player View](https://github.com/qkmaxware/TrekSharp/wiki/View-Modes)
