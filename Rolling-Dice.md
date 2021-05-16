@@ -8,6 +8,7 @@ Alternatively, the dice roller can be accessed on any [Character Sheet](https://
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/roll_task.png) 
 
 You can also click the challenge die next to any weapon in a character's inventory to roll damage against that many challenge dice.
+
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/roll_attack.png)
 
 # Add Dice to Pool
