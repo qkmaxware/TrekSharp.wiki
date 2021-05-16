@@ -2,6 +2,8 @@ TrekSharp is distributed as a progressive web application (PWA). While this brin
 
 When an update is released, the next time you launch the application a notification should appear in the bottom right corner telling you to update. Press the REFRESH button in the notification to apply the update and reload the app. 
 
+![](https://github.com/qkmaxware/TrekSharp/blob/root/docs/images/update.png?raw=true)
+
 If this update procedure does not work, an alternative manual approach to applying updates would be to
 1. Completely close the application
 2. Open the application anew
