@@ -2,6 +2,8 @@ The extended task tracker is designed to track Player progress towards completin
 
 This tool is located in the navigation menu under **Manage > Extended Tasks**
 
+![](https://github.com/qkmaxware/TrekSharp/blob/root/docs/images/extended_task.png?raw=true)
+
 # Usage
 Create an extended task using the **+ Task** button. Fill in details like the name of the task, its difficulty, magnitude, resistance, and work track length. 
 
