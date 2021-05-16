@@ -3,9 +3,11 @@ The dice roller is located in the toolshelf which can be accessed by the **Tools
 
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/dice_roller.png)
 
-Alternatively, the dice roller can be accessed on any [Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets). If you click an Attribute and Discipline combination a button will appear at the bottom of the sheet to instantly roll 2d20 against that target score. You can also click the challenge die next to any weapon to roll damage against that many challenge dice.
+Alternatively, the dice roller can be accessed on any [Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets). If you click an Attribute and Discipline combination a button will appear at the bottom of the sheet to instantly roll 2d20 against that target score.
 
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/roll_task.png) 
+
+You can also click the challenge die next to any weapon in a character's inventory to roll damage against that many challenge dice.
 ![](https://raw.githubusercontent.com/qkmaxware/TrekSharp/root/docs/images/roll_attack.png)
 
 # Add Dice to Pool
