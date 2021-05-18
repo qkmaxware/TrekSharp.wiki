@@ -30,4 +30,5 @@
   - Homebrewing
     - [Creating Data](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Homebrew-Data)
     - [Updating Data](https://github.com/qkmaxware/TrekSharp/wiki/Modifying-Homebrew-Data)
+    - [Sharing Data](https://github.com/qkmaxware/TrekSharp/wiki/Sharing-Homebrew-Sources)
   
