@@ -8,4 +8,4 @@ This document serves as a list of web-browsers which TrekSharp has been verified
 | Ubuntu (Linux) | | | | |
 | MacOS | 90.0.4430.212 | | 85.0.2 | 14.1 |
 | Android | 90.0.4430.210 | | 88.1.3 | |
-| IOS | | | |  | 
+| IOS | | | | 14.2 | 
