@@ -6,6 +6,6 @@ This document serves as a list of web-browsers which TrekSharp has been verified
 |---|---------------|----------------|-----------------|--------|
 | Windows 10 | 90.0.4430.212 | 90.0.818.62 | 78.9.0esr | |
 | Ubuntu (Linux) | | | | |
-| MacOS | | | |  |
+| MacOS | 90.0.4430.212 | | 85.0.2 | 14.1 |
 | Android | 90.0.4430.210 | | 88.1.3 | |
 | IOS | | | |  | 
