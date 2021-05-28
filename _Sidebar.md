@@ -11,9 +11,10 @@
     - [Creating Miniatures](https://github.com/qkmaxware/TrekSharp/wiki/Character-Miniatures)
   - [Creating Support Characters](https://github.com/qkmaxware/TrekSharp/wiki/Creating-Support-Characters)
   - [Viewing Your Character Sheet](https://github.com/qkmaxware/TrekSharp/wiki/Character-Sheets)
-  - Character Progression
-    - [Milestones](https://github.com/qkmaxware/TrekSharp/wiki/Apply-Milestone)
-    - [Promotion](https://github.com/qkmaxware/TrekSharp/wiki/Promotions)
+    - Character Progression
+      - [Milestones](https://github.com/qkmaxware/TrekSharp/wiki/Apply-Milestone)
+      - [Promotion](https://github.com/qkmaxware/TrekSharp/wiki/Promotions)
+    - [Advantages and Complications](https://github.com/qkmaxware/TrekSharp/wiki/Tracking-Advantages-and-Complications)
   - [Dice Rolling](https://github.com/qkmaxware/TrekSharp/wiki/Rolling-Dice)
   - [Tracking Momentum](https://github.com/qkmaxware/TrekSharp/wiki/Momentum-and-Threat-Tracker)
   - [Keeping a Personal Log](https://github.com/qkmaxware/TrekSharp/wiki/Personal-Logs)
